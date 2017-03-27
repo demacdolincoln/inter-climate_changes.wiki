@@ -10,4 +10,6 @@
 
 * [Metodologia do GHG Protocol da agricultura](www.ghgprotocol.org/files/ghgp/Metodologia.pdf)
 
+* [Climate Change Education](http://www.climatechangeeducation.org/k-12/math/index.html)
+
 * [Oficina Pegada Carbono (slides)](https://www.dropbox.com/s/pcik8dulik0okn2/3_como_medir_creditos_de_carbono_255.pdf?dl=0)
